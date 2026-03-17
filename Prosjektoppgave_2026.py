@@ -12,7 +12,7 @@ import datetime as dt
 
 
 #Lese inn excelfil og lagre data i arrays
-data = pd.read_excel(r"C:\Users\henri\OneDrive\Skrivebord\support_uke_24.xlsx") #Leser inn datafila
+data = pd.read_excel(r"support_uke_24.xlsx) #Leser inn datafila
 
 u_dag = np.array(data["Ukedag"]) #Definerer
 kl_slett = np.array(data["Klokkeslett"])
